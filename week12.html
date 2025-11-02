@@ -1,0 +1,9 @@
+<script>
+function saveTasks(){ localStorage.setItem("tasks", JSON.stringify(tasks)); }
+function loadTasks(){ 
+    const saved = localStorage.getItem("tasks"); 
+    if(saved){ tasks = JSON.parse(saved); showTasks(); } 
+}
+loadTasks();
+console.log("Week 11: LocalStorage persistence enabled");
+</script>
